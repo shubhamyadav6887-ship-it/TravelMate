@@ -1,0 +1,497 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fa;
+    color: #222;
+}
+
+.navbar {
+    background: #102b46;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(#0006, #0006),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1600")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn, button {
+    background: #ff8c42;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.packages, .reviews, .contact, .about {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.packages h2, .reviews h2,
+.contact h2, .about h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.package-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card h3, .card p, .card h4 {
+    margin: 12px;
+}
+
+.card h4 {
+    color: #e87529;
+}
+
+.review-card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 550px;
+    border-radius: 10px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+.contact form {
+    max-width: 550px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact input, .contact textarea {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+.contact textarea {
+    min-height: 120px;
+}
+
+footer {
+    background: #102b46;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+.itinerary {
+    padding: 65px 7%;
+    text-align: center;
+    background: #eaf3f8;
+}
+
+.itinerary h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #102b46;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.itinerary-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.day-card {
+    background: white;
+    padding: 25px;
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0002;
+    border-top: 4px solid #ff8c42;
+}
+
+.day-card h3 {
+    color: #102b46;
+    margin-bottom: 15px;
+}
+
+.day-card p {
+    line-height: 1.6;
+    color: #555;
+}
+.itinerary {
+    padding: 65px 7%;
+    text-align: center;
+    background: #eaf3f8;
+}
+
+.itinerary h2 {
+    font-size: 32px;
+    color: #102b46;
+    margin-bottom: 20px;
+}
+
+.itinerary-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.day-card {
+    background: white;
+    padding: 25px;
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.day-card h3 {
+    color: #102b46;
+    margin-bottom: 15px;
+}
+
+.day-card p {
+    line-height: 1.6;
+}
+.destination-search {
+    padding: 45px 7%;
+    text-align: center;
+    background: #eaf3f8;
+}
+
+.destination-search h2 {
+    color: #102b46;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.destination-search input {
+    width: 80%;
+    max-width: 500px;
+    padding: 15px;
+    margin-top: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#searchMessage {
+    margin-top: 12px;
+    color: #d35400;
+}
+#travellers {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+    font-size: 16px;
+}
+
+.contact button {
+    font-size: 16px;
+    font-weight: bold;
+}
+/* ===== Responsive enhancements ===== */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+body {
+    font-size: 16px;
+    overflow-x: hidden;
+    overflow-wrap: break-word;
+}
+
+img, video, iframe, embed, object, svg, canvas {
+    max-width: 100%;
+}
+
+img, video {
+    height: auto;
+}
+
+.card img {
+    height: 190px;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+.card {
+    max-width: 100%;
+}
+
+/* Comfortable tap targets on touch devices and smaller screens */
+@media (max-width: 1024px), (pointer: coarse) {
+    .btn, button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        min-width: 44px;
+        font-size: 16px;
+    }
+
+    .navbar a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 4px;
+    }
+
+    input, textarea, select {
+        font-size: 16px;
+        min-height: 44px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .packages, .reviews, .contact, .about,
+    .itinerary, .destination-search {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+}
+
+/* Small tablets & phones: collapsible navigation */
+@media (max-width: 768px) {
+    .navbar {
+        position: relative;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0;
+        padding: 12px 5%;
+    }
+
+    .navbar h2 {
+        font-size: 22px;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        padding: 0;
+        background: transparent;
+        border: 1px solid #ffffff55;
+        border-radius: 6px;
+    }
+
+    .nav-toggle-bar {
+        display: block;
+        width: 22px;
+        height: 2px;
+        background: white;
+        border-radius: 2px;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle[aria-expanded="true"] .nav-toggle-bar:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .navbar ul.nav-menu {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 0;
+        margin-top: 12px;
+        border-top: 1px solid #ffffff33;
+    }
+
+    .navbar ul.nav-menu.is-open {
+        display: flex;
+    }
+
+    .navbar ul.nav-menu li {
+        border-bottom: 1px solid #ffffff22;
+    }
+
+    .navbar ul.nav-menu a {
+        display: flex;
+        width: 100%;
+        min-height: 48px;
+        padding: 0 4px;
+        font-size: 17px;
+    }
+
+    .hero {
+        min-height: 420px;
+        padding: 30px 5%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .packages h2, .reviews h2,
+    .contact h2, .about h2, .itinerary h2 {
+        font-size: 28px;
+    }
+
+    .destination-search h2 {
+        font-size: 26px;
+    }
+
+    .destination-search input {
+        width: 100%;
+    }
+
+    .packages, .reviews, .contact, .about, .itinerary {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .itinerary-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .day-card {
+        width: auto;
+    }
+}
+
+/* Phones */
+@media (max-width: 560px) {
+    .hero {
+        min-height: 360px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card img {
+        height: 210px;
+    }
+
+    .itinerary-container {
+        grid-template-columns: 1fr;
+    }
+
+    .day-card, .review-card {
+        padding: 20px;
+    }
+
+    .contact button {
+        width: 100%;
+    }
+}

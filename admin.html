@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate Admin</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 30px;
+            background: #eef3f8;
+            font-size: 16px;
+            overflow-wrap: anywhere;
+        }
+        @media (max-width: 600px) {
+            body { padding: 16px; }
+            h1 { font-size: 26px; }
+            .booking { padding: 16px; }
+        }
+        h1 {
+            color: #102b46;
+            text-align: center;
+        }
+        .booking {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<h1>TravelMate Admin Dashboard</h1>
+<h2 id="total"></h2>
+
+<div id="bookingList"></div>
+
+<script>
+const bookings = JSON.parse(
+    localStorage.getItem("travelBookings")
+) || [];
+const validBookings = bookings.filter(b =>
+    b.name || b.email || b.destination ||
+    b.date || b.travellers || b.message
+);
+
+document.getElementById("total").textContent =
+    "Total Bookings: " + validBookings.length;
+
+const list = document.getElementById("bookingList");
+
+validBookings.forEach(function(b) {
+    const card = document.createElement("div");
+    card.className = "booking";
+
+    const details = [
+        "Name: " + b.name,
+        "Email: " + b.email,
+        "Destination: " + b.destination,
+        "Date: " + b.date,
+        "Travellers: " + b.travellers,
+        "Message: " + b.message
+    ];
+
+    details.forEach(function(detail) {
+        const p = document.createElement("p");
+        p.textContent = detail;
+        card.appendChild(p);
+    });
+
+    list.appendChild(card);
+});
+</script>
+
+</body>
+</html>

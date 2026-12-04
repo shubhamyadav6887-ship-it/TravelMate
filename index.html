@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate - Explore The World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2>TravelMate ✈️</h2>
+            <button class="nav-toggle" type="button" aria-controls="primary-menu" aria-expanded="false" aria-label="Open menu">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+            </button>
+            <ul id="primary-menu" class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#itinerary">Itinerary</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Explore The World With Us</h1>
+            <p>Discover beautiful destinations and unforgettable journeys.</p>
+            <a href="#packages" class="btn">Explore Packages</a>
+        </div>
+    </section>
+    <section class="destination-search">
+    <h2>Find Your Destination</h2>
+    <p>Where do you want to travel?</p>
+
+    <input
+        type="text"
+        id="destinationSearch"
+        placeholder="Search Manali, Goa, Bali..."
+    >
+
+    <p id="searchMessage"></p>
+</section>
+
+    <section class="packages" id="packages">
+        <h2>Our Tour Packages</h2>
+
+        <div class="package-container">
+            <div class="card">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600" alt="Manali">
+                <h3>Manali Trip</h3>
+                <p>5 Days / 4 Nights</p>
+                <h4>₹8,999</h4>
+                <button onclick="bookTrip('Manali')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600" alt="Goa">
+                <h3>Goa Trip</h3>
+                <p>4 Days / 3 Nights</p>
+                <h4>₹7,999</h4>
+                <button onclick="bookTrip('Goa')">Book Now</button>
+            </div>
+
+            <div class="card">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1528181304800-259b08848526?w=600" alt="Bali">
+                <h3>Bali Trip</h3>
+                <p>6 Days / 5 Nights</p>
+                <h4>₹24,999</h4>
+                <button onclick="bookTrip('Bali')">Book Now</button>
+            </div>
+        </div>
+    </section>
+    
+<section class="itinerary" id="itinerary">
+    <h2>Our Travel Itinerary</h2>
+    <p>Explore your journey day by day</p>
+
+    <div class="itinerary-container">
+
+        <div class="day-card">
+            <h3>Day 1 - Arrival</h3>
+            <p>Arrive at destination and check into hotel.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 2 - Sightseeing</h3>
+            <p>Visit famous tourist places and markets.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 3 - Adventure</h3>
+            <p>Enjoy adventure activities and beautiful views.</p>
+        </div>
+
+        <div class="day-card">
+            <h3>Day 4 - Departure</h3>
+            <p>Return home with beautiful memories.</p>
+        </div>
+
+    </div>
+</section>
+
+    <section class="about" id="about">
+        <h2>About TravelMate</h2>
+        <p>We help people explore amazing destinations with affordable
+        packages, comfortable journeys and unforgettable experiences.</p>
+    </section>
+
+    <section class="reviews" id="reviews">
+        <h2>Customer Reviews</h2>
+        <div class="review-card">
+            <h3>Rahul Sharma ⭐⭐⭐⭐⭐</h3>
+            <p>Amazing experience! The trip was well organised.</p>
+        </div>
+        <div class="review-card">
+            <h3>Priya Verma ⭐⭐⭐⭐⭐</h3>
+            <p>Beautiful destinations and great service.</p>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Send an Inquiry</h2>
+        <form id="inquiryForm">
+            <input type="text" id="customerName" placeholder="Your Name" required>
+            <input type="email" id="customerEmail" placeholder="Your Email" required>
+            <input type="text" id="destination" placeholder="Destination" required>
+            <input
+    type="number"
+    id="travellers"
+    placeholder="Number of Travellers"
+    min="1"
+    max="20"
+    required
+>
+            <input type="date" id="travelDate" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Book My Trip</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>©️ 2026 TravelMate. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
